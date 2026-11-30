@@ -9,7 +9,7 @@ async function getLastUpdatedTime() {
             const response = await fetch(url, {
                 method: `GET`,
                 headers: {
-                    `Accept`: `application/vnd.github.v3+json`,
+                    "Accept": "application/vnd.github.v3+json",
                 }
             });
             
@@ -22,7 +22,7 @@ async function getLastUpdatedTime() {
                 const lastCommitDate = new Date(commits[0].commit.committer.date);
 
                 // Displaying the time on load
-                document.getElementById(`last-updated`).innerText = `Last Modified Time: ${lastCommitDate.toLocaleString()`};
+                document.getElementById(`last-updated`).innerText = `Last Modified Time: ${lastCommitDate.toLocaleString()}`;
             } else {
                 document.getElementById(`last-updated`).innerText = `No commits found in the repository.`;
         }
@@ -59,12 +59,12 @@ function displayTotalWordCount() {
 
     totalWordCount += displayWordCount(sectionId);
     }
-    document.getElementById(`word-count`).innerText = Total word count: ${totalWordCount};
+    document.getElementById(`word-count`).innerText = `Total word count: ${totalWordCount}`;
 
 }
 
 // run both when loads
 window.onload = function() {
-        getLastUpdaedTime();
-        displayTotalWordCount;
+        getLastUpdatedTime();
+        displayTotalWordCount();
 };
