@@ -31,14 +31,6 @@ async function getLastUpdatedTime() {
         document.getElementById(`last-updated`).innerText = `Error fetching update time. Please check the repository details.`;
     }
 }
-
-const depthSlider = document.getElementById("depth");
-depthSlider.addEventListener("input", function () {
-    const depth = Number(depthSlider.value);
-    document.getElementById("depth-value").innerText = depth;
-    document.getElementById("pressure-value").innerText = (1 + depth / 10).toFixed(1);
-});
-
 async function verifyLastUpdatedTime() {
     document.getElementById(`last-updated`).innerText = `Verifying...`;
     await getLastUpdatedTime();
