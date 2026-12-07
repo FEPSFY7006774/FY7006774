@@ -68,3 +68,10 @@ window.onload = function() {
         getLastUpdatedTime();
         displayTotalWordCount();
 };
+
+const depthSlider = document.getElementById("depth");
+depthSlider.addEventListener("input", function () {
+    const depth = Number(depthSlider.value);
+    document.getElementById("depth-value").innerText = depth;
+    document.getElementById("pressure-value").innerText = (1 + depth / 10).toFixed(1);
+});
