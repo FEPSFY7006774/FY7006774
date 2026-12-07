@@ -99,18 +99,11 @@ button:hover {
 
 a { color: var(--accent); }
 
-.cite {
-  text-decoration: none;
-  font-weight:600;
-}
-
-.cite:hover { text-decoration: underline; }
-
 img { max-width: 100%; height: auto; }
 
 figure {
   margin: 1.5rem 0;
-  text-align: center
+  text-align: center;
 }
 
 figcaption {
