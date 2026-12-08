@@ -121,5 +121,24 @@ footer {
   margin-top: 2rem;
 }
 
+.to-top {
+  position: fixed;
+  bottom: 1rem;
+  right: 1rem;
+  width: 2.6rem;
+  height: 2.6rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--accent);
+  color: #ffffff;
+  border-radius: 50%;
+  font-size: 1.4rem;
+  text-decoration: none;
+}
+
+.to-top:hover {
+  background: var(--text);
+}
 
 
